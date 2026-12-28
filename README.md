@@ -4,11 +4,11 @@
 
 <p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1718276983/93324/fast_meow_party.gif" width="40"></p>
 
-🔭 **Currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤**
+🔭 **Currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤** <img src="https://media.giphy.com/media/1tDAzdBoIl5GwAsgpd/giphy.gif" width="40">
 
 🌱 **Spend most of my free time on LLMs and agentic systems 🧠, usually running things locally before I trust a hosted API with anything 🔒**
 
-🛠️ **Shipped so far: [MarketPulse](https://github.com/gundavarapuindira25-max/marketpulse) 📈, [Meeting Notes](https://github.com/gundavarapuindira25-max/meeting-notes) 🗒️, [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) ☁️** <img src="https://media.giphy.com/media/1tDAzdBoIl5GwAsgpd/giphy.gif" width="40">
+🛠️ **Shipped so far: [MarketPulse](https://github.com/gundavarapuindira25-max/marketpulse) 📈, [Meeting Notes](https://github.com/gundavarapuindira25-max/meeting-notes) 🗒️, [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) ☁️**
 
 <p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643514738/7421/typingcat.gif" width="55"></p>
 
