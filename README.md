@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=F472B6&vCenter=true&width=650&lines=software%20engineer%2C%20always%20building%20something%20%F0%9F%92%BB%3Brunning%20on%20ambition%20and%20good%20playlists%20%F0%9F%8E%A7%3Balways%20down%20for%20one%20more%20side%20project%20%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB%3Bfight%20on%20%E2%9A%94%EF%B8%8F)
 
-<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643514140/990/party_parrot.gif" width="40"></p>
+<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643515334/13528/blob-spiral.gif" width="40"></p>
 
 🔭 **Currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤**
 
@@ -14,11 +14,11 @@
 
 🎓 **M.S. in Analytics from USC (fight on ⚔️), learned to actually care about uptime 📶 while building data pipelines for the Red Cross ❤️**
 
-🍜 **Fueled by ramen and matcha 🍵 always** <img src="https://media.giphy.com/media/8OsLOZYoV9gDVXVkAv/giphy.gif" width="55">
+🍜 **Fueled by ramen and matcha 🍵 always** <img src="https://media.giphy.com/media/Z2IoReHYnRxyU/giphy.gif" width="55">
 
 🏆 **Way too competitive about sports 🤼, even the friendly games 👀** <img src="https://emojis.slackmojis.com/emojis/images/1643514981/10081/heading_parrot.gif" width="55">
 
-<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643514140/990/party_parrot.gif" width="40"></p>
+<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643515334/13528/blob-spiral.gif" width="40"></p>
 
 ![Skills](https://skillicons.dev/icons?i=python,java,react,ts,postgres,aws,git)
 
