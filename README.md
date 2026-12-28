@@ -6,9 +6,9 @@
 
 🔭 **Currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤**
 
-🌱 **Spend most of my free time on LLMs and agentic systems 🧠, usually running things locally before I trust a hosted API with anything 🔒**
+🌱 **Spend most of my free time on LLMs and agentic systems 🧠, usually running things locally before I trust a hosted API with anything 🔒** <img src="https://emojis.slackmojis.com/emojis/images/1765199147/133275/claude-thinking.gif" width="40">
 
-🛠️ **Shipped so far: [MarketPulse](https://github.com/gundavarapuindira25-max/marketpulse) 📈, [Meeting Notes](https://github.com/gundavarapuindira25-max/meeting-notes) 🗒️, [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) ☁️** <img src="https://media.giphy.com/media/1tDAzdBoIl5GwAsgpd/giphy.gif" width="55">
+🛠️ **Shipped so far: [MarketPulse](https://github.com/gundavarapuindira25-max/marketpulse) 📈, [Meeting Notes](https://github.com/gundavarapuindira25-max/meeting-notes) 🗒️, [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) ☁️** <img src="https://emojis.slackmojis.com/emojis/images/1643514738/7421/typingcat.gif" width="55">
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&height=3&color=0:A78BFA,100:F472B6&section=footer)
 
@@ -16,7 +16,7 @@
 
 🍜 **Fueled by ramen and matcha 🍵 always** <img src="https://media.giphy.com/media/8OsLOZYoV9gDVXVkAv/giphy.gif" width="55">
 
-🏆 **Way too competitive about sports 🤼, even the friendly games 👀** <img src="https://media.giphy.com/media/Dvb9D11v4o5IeD35kB/giphy.gif" width="55">
+🏆 **Way too competitive about sports 🤼, even the friendly games 👀** <img src="https://emojis.slackmojis.com/emojis/images/1643514981/10081/heading_parrot.gif" width="55">
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F472B6,100:A78BFA&section=footer)
 
