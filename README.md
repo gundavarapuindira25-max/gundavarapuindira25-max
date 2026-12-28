@@ -1,4 +1,4 @@
-# Hey, I'm Indira ✌️
+# Hey, I'm Indira ✨
 
 ![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=F472B6&vCenter=true&width=650&lines=software%20engineer%2C%20always%20building%20something%20%F0%9F%92%BB%3Brunning%20on%20ambition%20and%20good%20playlists%20%F0%9F%8E%A7%3Balways%20down%20for%20one%20more%20side%20project%20%F0%9F%9A%80%3Bfight%20on%20%E2%9A%94%EF%B8%8F)
 
