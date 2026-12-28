@@ -1,5 +1,7 @@
 # hey, I'm Indira ✌️
 
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=FF6B6B&center=true&vCenter=true&width=500&lines=building%20agents%20that%20call%20real%20AWS%20APIs%20%F0%9F%A4%96%3Bfueled%20by%20ramen%20and%20matcha%20%F0%9F%8D%9C%F0%9F%8D%B5%3Bway%20too%20competitive%20about%20sports%20%F0%9F%8F%86%3Bfight%20on%20%E2%9A%94%EF%B8%8F)
+
 🔭 currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤
 
 🌱 spend most of my free time on LLMs and agentic systems 🧠, usually running things locally before I trust a hosted API with anything 🔒
@@ -11,5 +13,7 @@
 🍜 fueled by ramen and matcha 🍵 always
 
 🏆 way too competitive about sports 🤼, even the friendly games 👀
+
+![Skills](https://skillicons.dev/icons?i=python,java,react,ts,postgres,aws,git)
 
 📫 gundavarapuindira25@gmail.com ✉️ · [linkedin](https://linkedin.com/in/indira-gundavarapu) 🔗 · [portfolio](https://gundavarapuindira25-max.github.io/my-portfolio/) 🌐
