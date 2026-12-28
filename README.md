@@ -1,6 +1,6 @@
 # hey, I'm Indira ✌️
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=FF6B6B&center=true&vCenter=true&width=500&lines=building%20agents%20that%20call%20real%20AWS%20APIs%20%F0%9F%A4%96%3Bfueled%20by%20ramen%20and%20matcha%20%F0%9F%8D%9C%F0%9F%8D%B5%3Bway%20too%20competitive%20about%20sports%20%F0%9F%8F%86%3Bfight%20on%20%E2%9A%94%EF%B8%8F)
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=FF6B6B&center=true&vCenter=true&width=500&lines=software%20engineer%2C%20always%20building%20something%20%F0%9F%92%BB%3Bfueled%20by%20ramen%20and%20matcha%20%F0%9F%8D%9C%F0%9F%8D%B5%3Bway%20too%20competitive%20about%20sports%20%F0%9F%8F%86%3Bfight%20on%20%E2%9A%94%EF%B8%8F)
 
 🔭 currently building [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai) 🤖, an AWS incident investigator that calls real IAM and CloudTrail APIs instead of pretending to 😤
 
