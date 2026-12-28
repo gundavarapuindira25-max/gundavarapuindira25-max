@@ -6,7 +6,7 @@
 
 🛠️ shipped so far: [MarketPulse](https://github.com/gundavarapuindira25-max/marketpulse), [Meeting Notes](https://github.com/gundavarapuindira25-max/meeting-notes), [CloudOps AI](https://github.com/gundavarapuindira25-max/cloud-ai)
 
-🎓 M.S. in Analytics from USC, learned to actually care about uptime while building data pipelines for the Red Cross
+🎓 M.S. in Analytics from USC (fight on ⚔️), learned to actually care about uptime while building data pipelines for the Red Cross
 
 🍜 fueled by ramen and matcha
 
