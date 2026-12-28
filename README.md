@@ -18,7 +18,7 @@
 
 🏆 **Way too competitive about sports 🤼, even the friendly games 👀** <img src="https://emojis.slackmojis.com/emojis/images/1643514981/10081/heading_parrot.gif" width="55">
 
-<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643515334/13528/blob-spiral.gif" width="40"></p>
+<p align="center"><img src="https://emojis.slackmojis.com/emojis/images/1643516045/20698/2blobs.gif" width="40"></p>
 
 ![Skills](https://skillicons.dev/icons?i=python,java,react,ts,postgres,aws,git)
 
